@@ -24,6 +24,7 @@ function inspect(relative) {
   }
 }
 inspect('index.html');
+inspect('v2.html');
 inspect('resume.html');
 for (const file of ['tests/portfolio-content.cjs', 'tests/resume-interactions.cjs', 'tests/deployment-assets.cjs', 'card/brand-assets.md']) inspect(file);
 const manifest = [...files].sort();
